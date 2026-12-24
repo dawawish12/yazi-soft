@@ -1,8 +1,134 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Yazi Soft</title>
+    <meta name="description" content="Yazi Soft builds software with accessibility in mind, for everyone.">
+    <style>
+        :root {
+            --ink: #1c241c;
+            --muted: #3d4a3d;
+            --paper: #f6f7f4;
+            --card: #ffffff;
+            --green: #146c43;
+            --green-dark: #0e4d30;
+            --line: #d7e0d8;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, "Times New Roman", serif;
+            color: var(--ink);
+            background: var(--paper);
+            line-height: 1.6;
+        }
+
+        a {
+            color: var(--green-dark);
+        }
+
+        a:focus-visible,
+        .contact a:focus-visible {
+            outline: 3px solid var(--green);
+            outline-offset: 3px;
+        }
+
+        .skip {
+            position: absolute;
+            left: 1rem;
+            top: -4rem;
+            background: #fff;
+            color: var(--ink);
+            padding: 0.5rem 0.75rem;
+            z-index: 2;
+        }
+
+        .skip:focus {
+            top: 1rem;
+        }
+
+        .banner {
+            background: var(--green-dark);
+            color: #fff;
+        }
+
+        .banner-inner,
+        main,
+        footer {
+            width: min(720px, calc(100% - 2rem));
+            margin-inline: auto;
+        }
+
+        .banner-inner {
+            padding: 1.25rem 0;
+        }
+
+        .brand {
+            margin: 0;
+            font-family: "Segoe UI", system-ui, sans-serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+        }
+
+        .tagline {
+            margin: 0.2rem 0 0;
+            font-family: "Segoe UI", system-ui, sans-serif;
+            font-size: 0.95rem;
+            opacity: 0.92;
+        }
+
+        main {
+            padding: 2.5rem 0 3rem;
+        }
+
+        h1 {
+            margin: 0 0 0.75rem;
+            font-size: 2rem;
+            line-height: 1.2;
+        }
+
+        .intro {
+            font-size: 1.15rem;
+            margin-top: 0;
+        }
+
+        section {
+            margin-top: 2.25rem;
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-top: 4px solid var(--green);
+            border-radius: 8px;
+            padding: 1.25rem 1.35rem 0.5rem;
+        }
+
+        h2 {
+            margin: 0 0 0.75rem;
+            font-family: "Segoe UI", system-ui, sans-serif;
+            font-size: 1.15rem;
+        }
+
+        .contact a {
+            font-family: "Segoe UI", system-ui, sans-serif;
+            font-weight: 650;
+        }
+
+        footer {
+            padding: 0 0 2.5rem;
+            font-family: "Segoe UI", system-ui, sans-serif;
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+    </style>
 </head>
+<<<<<<< Updated upstream
+=======
+<<<<<<< HEAD
 <body bgcolor="green"">
     <h1>Welcome to Yazi Soft</h1>
     <p>My first website!</p>
@@ -21,5 +147,41 @@
     <li>test2</li>
     </ol>
     <p bgcolor="red">ttt</p>
+<<<<<<< HEAD
+=======
+>>>>>>> Stashed changes
+<body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="banner">
+        <div class="banner-inner">
+            <p class="brand">Yazi Soft</p>
+            <p class="tagline">Software with accessibility in mind.</p>
+        </div>
+    </header>
+    <main id="content">
+        <h1>Welcome to Yazi Soft</h1>
+        <p class="intro">Accessibility for everyone. This is my first website.</p>
+
+        <section aria-labelledby="about-heading">
+            <h2 id="about-heading">About</h2>
+            <p>This is all about humanity.</p>
+            <p>This is all done with God.</p>
+            <p>This is the Christmas season.</p>
+        </section>
+
+        <section class="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
+            <p>Say hello at <a href="mailto:hello@yazi-soft.com">hello@yazi-soft.com</a>.</p>
+        </section>
+    </main>
+    <footer>
+        <p>Yazi Soft · 2026</p>
+    </footer>
+<<<<<<< Updated upstream
+=======
+>>>>>>> b28948e (update for the website)
+>>>>>>> Stashed changes
+=======
+>>>>>>> origin/development
 </body>
 </html>
